@@ -1,0 +1,10 @@
+[project]
+name = "de-ai2026-hw1"
+version = "0.1.0"
+requires-python = ">=3.13"
+dependencies = []
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.4.0",
+]
